@@ -1,6 +1,6 @@
 # Guión de sesión de Terraform
 
-<img title="Terraform" src="file:///C:/Users/Alfis/Downloads/terraform-hashicorp-logo-920x920-sue-v0-920x613.png" alt="Terraform Logo" width="300" data-align="left">
+<img title="Terraform" src="https://github.com/Mendorr/Terraform/blob/main/assets/terraform-logo.png" alt="Terraform Logo" width="300" data-align="left">
 
 ## 1. Descripción de la herramienta
 
