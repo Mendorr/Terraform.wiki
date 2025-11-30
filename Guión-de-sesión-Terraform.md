@@ -28,13 +28,47 @@ La importancia de Terraform radica en su capacidad para simplificar y automatiza
 
 ## 2. Requisitos previos
 
-Para el desarrollo de la parte práctica en este proyecto, se debe de contar con el siguiente software instalado
+Antes de comenzar con la instalación de Terraform, es necesario asegurarse de que el entorno de trabajo cumple con los siguientes requisitos. Esto garantizará que la herramienta funcione correctamente y que se pueda completar la parte práctica del proyecto sin incidencias.
+- [x] **Sistema operativo compatible**
+  Terraform es compatible con los principales **sistemas operativos**:
+  
+  * Windows (10/11)
+  
+  * macOS
+  
+  * Linux nativo y distribucione basadas en Debian, RedHat, Arch, etc.
+  
+  Asegúrate de conocer tu arquitectura (x86_64 o ARM), ya que la descarga puede variar.
+- [x] **Git instalado**
+  Git será necesario para:
+  
+  * Descargar el repositorio del proyecto
+  
+  * Gestionar versiones de infraestructura
+  
+  * Clonar ejemplos o módulos externos, si fuera necesaro
+    Puedes verificar su instalación ejecutando:
+    
+    ```bash
+    git --version
+    ```
 
-1. Sistema operativo soportado (Windows, macOS, Linux)
-2. Git instalado
-3. Permisos de administrador
-4. Acceso a internet
-5. Instalación de Docker Desktop
+- [x] **Permisos de administrador**
+  En algunos sistemas, la instalación y configuración de Terraform requieren permisos de superusuario (administrador), especialmente cuando:
+  
+  * Se modifican variables de entorno.
+  
+  * Se añaden binarios al PATH.
+  
+  * Se gestionan componentes del sistema.
+
+- [x] **Docker Desktop**
+  Terraform se integrará en el proyecto con el **proveedor Docker**, por lo que es importante tener **Docker Desktop** instalado y funcionando.
+  Verifique que Docker funciona:
+
+  ```bash
+  docker --version
+  ```
 
 ## 3. Descarga e instalación de Terraform
 
