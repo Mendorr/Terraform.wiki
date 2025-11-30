@@ -71,7 +71,43 @@ Antes de comenzar con la instalación de Terraform, es necesario asegurarse de q
   ```
 
 ## 3. Descarga e instalación de Terraform
+### Instalación en macOS
 
+La instalación de Terraform para el sistema operativo de macOS se realiza en los siguientes 3 pasos:
+
+1. Instalación de `Homebrew`, un sistema gestor de paquetes:  
+   
+   Copia el siguiente comando en tu terminal:
+   
+   ```bash
+   /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+   ```
+   
+   Una vez copiado y presionado `Enter ↵` , te pedirá la contraseña de `sudo`. Una vez se la proporciones, se debe pulsar nuevamente `Enter ↵` y tu gestor de paquetes estará listo.
+
+2. Instalación de `hashicorp/tap`, repositorio relacionado con `Homebrew` para la instalación de paquetes:  
+
+   Copia el siguiente comando en tu terminal:
+   
+   ```bash
+   brew tap hashicorp/tap
+   ```
+   
+    Con este comando ya tiene instalado el instalador de paquetes externo.
+
+3. Instalación de `Terraform`:  
+    
+   Copia el siguiente comando en tu terminal:
+   
+   ```bash
+   brew tap hashicorp/tap/terraform
+   ```
+   
+   Terraform debe de estar ya instalado correctamente en tu equipo, comprobación con:
+   
+   ```bash
+   terraform --version
+   ```
 
 
 ## 4. Tabla  y flujo de comandos básicos de Terraform
