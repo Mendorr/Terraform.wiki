@@ -4,8 +4,7 @@
 - [Home](Home)
 
 ## 📘 Guiones y documentación
-- [Guión de instalación de Terraform](Guión-de-instalación-de-Terraform)
-- [Guión de sesión de Terraform](Guión-de-sesión-de-Terraform)
+- [Guión de sesión de Terraform](https://github.com/Mendorr/Terraform/wiki/Gui%C3%B3n-de-sesi%C3%B3n-Terraform)
 
 ## 🧪 Ejercicios prácticos
 - [Ejercicio 1 – Por definir](Ejercicio-1)
