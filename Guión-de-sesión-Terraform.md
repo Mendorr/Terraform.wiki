@@ -133,7 +133,7 @@ A continuación se detallan los pasos para instalar Terraform en sistemas Window
    1. Localízalo en tu carpeta de descargas.
    2. Haz clic derecho → **Extraer todo**.
    3. Tras la extracción, se generará una carpeta que contiene un único archivo, además de la licencia asociada al software:
-       `terraform.exe`
+       `terraform.exe`  
       Este es Terraform en sí mismo, no requiere instalación adicional.
       <br></br>
 
