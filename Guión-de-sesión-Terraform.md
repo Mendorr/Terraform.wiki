@@ -108,7 +108,117 @@ La instalación de Terraform para el sistema operativo de macOS se realiza en lo
    ```bash
    terraform --version
    ```
+### Instalación en Windows
 
+A continuación se detallan los pasos para instalar Terraform en sistemas Windows de forma manual utilizando el fichero binario oficial.
+<br>
+
+1. ##### **Descargar el binario de Terraform**
+   
+   1. Accede a la página oficial de descargas:  
+      [👉 Terraform Installer](https://developer.hashicorp.com/terraform/install)
+   2. Desplázate hasta la sección **Windows**.
+   3. Selecciona el archivo correspondiente a la arquitectura de tu equipo:
+      * **AMD64** → Para la mayoría de equipos actuales con arquitectura AMD(64 bits)
+      * 386 → Recomendada si no tienes arquitectura AMD.
+   <br></br>
+   > 💡*Si no sabes tu arquitectura*:
+   > Ve a **Configuración** > **Sistema** > **Acerca de** y comprueba el tipo de sistema.
+   
+
+2. ##### **Descomprimir el archivo** `.zip`
+   
+   Una vez descargado el archivo:
+   
+   1. Localízalo en tu carpeta de descargas.
+   2. Haz clic derecho → **Extraer todo**.
+   3. Tras la extracción, se generará una carpeta que contiene un único archivo, además de la licencia asociada al software:
+       `terraform.exe`
+      Este es Terraform en sí mismo, no requiere instalación adicional.
+      <br></br>
+
+3. ##### **Añadir Terraform al PATH**
+   
+   Una vez tenemos el fichero binario de Terraform, es conveniente registrarlo en el PATH de nuestros equipos para que podamos trabajar con este software desde la terminal.
+   
+   1. Mueve `terraform.exe` a una carpeta fija de tu sistema, por ejemplo:
+      
+           `C:\Terraform\`
+   
+   2. Añade dicha ruta al **PATH** del sistema:
+      
+      * En el navegador de Windows, incluir la palabra `entorno`  → Abrir `Editar las variables de entorno del sistema`.
+      
+      * Seleccionar la opción del menú, llamada `Variables de entorno...`.
+      
+      * En sección inferior, llamada **Variables del sistema**, buscar una que se llama `Path` → Realizar *doble clic* sobre ella.
+      
+      * Seleccionar la opción `Nuevo` e incluir la ruta `C:\Terraform\`.
+      
+      * Reiniciar la terminal si se tenía abierta durante este proceso e introducir el siguiente comando:
+        
+        ```bash
+        terraform
+        ```
+        
+         Si no salen errores, **se ha completado** el proceso de instalación de Terraform en tu equipo
+
+### Instalación en Linux
+
+A continuación se presentan los pasos para la instalación de Terraform en Linux.
+
+#### **Via Package Manager**
+
+1. Ubuntu | Debian
+   
+   ```bash
+   wget -O - https://apt.releases.hashicorp.com/gpg | sudo gpg --dearmor -o /usr/share/keyrings/hashicorp-archive-keyring.gpg
+   echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/hashicorp-archive-keyring.gpg] https://apt.releases.hashicorp.com $(grep -oP '(?<=UBUNTU_CODENAME=).*' /etc/os-release || lsb_release -cs) main" | sudo tee /etc/apt/sources.list.d/hashicorp.list
+   sudo apt update && sudo apt install terraform
+   ```
+
+2. CentOS | RHEL
+   
+   ```bash
+   sudo yum install -y yum-utils
+   sudo yum-config-manager --add-repo https://rpm.releases.hashicorp.com/RHEL/hashicorp.repo
+   sudo yum -y install terraform
+   ```
+
+3. Fedora 41
+   
+   ```bash
+   sudo dnf install -y dnf-plugins-core
+   sudo dnf config-manager addrepo --from-repofile=https://rpm.releases.hashicorp.com/fedora/hashicorp.repo
+   sudo dnf -y install terraform
+   ```
+
+4. Fedora 42
+   
+   ```bash
+   wget -O- https://rpm.releases.hashicorp.com/fedora/hashicorp.repo | sudo tee /etc/yum.repos.d/hashicorp.repo
+   sudo yum list available | grep hashicorp
+   sudo dnf -y install terraform
+   ```
+
+5. Amazon Linux
+   
+   ```bash
+   sudo yum install -y yum-utils shadow-utils
+   sudo yum-config-manager --add-repo https://rpm.releases.hashicorp.com/AmazonLinux/hashicorp.repo
+   sudo yum install terraform
+   ```
+
+6. Homebrew
+   
+   ```bash
+   brew tap hashicorp/tap
+   brew install hashicorp/tap/terraform
+   ```
+
+#### **Via fichero binario**
+
+Útil para sistemas operativos **FreeBSD**, **OpenBSD** y **Solaris**
 
 ## 4. Tabla  y flujo de comandos básicos de Terraform
 
