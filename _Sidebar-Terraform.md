@@ -4,7 +4,14 @@
 - [Home](Home)
 
 ## 📘 Guiones y documentación
+
+**Módulo 1 - Fundamentos**
 - [Guión de sesión de Terraform](https://github.com/Mendorr/Terraform/wiki/Gui%C3%B3n-de-sesi%C3%B3n-Terraform)
+
+**Módulo 2 - Conceptos Avanzados de Terraform**
+- [Módulos y Reutilización de Código]()
+- [Manejo de Secretos y Variables]()
+- [Providers y Conectores Cloud]()
 
 ## 🧪 Ejercicios prácticos
 - [Ejercicio 1 – Por definir](Ejercicio-1)
