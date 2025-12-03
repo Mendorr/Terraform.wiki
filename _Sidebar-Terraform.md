@@ -17,7 +17,6 @@
 - [Ejercicio 1 – Por definir](Ejercicio-1)
 - [Ejercicio 2 – Por definir](Ejercicio-2)
 - [Ejercicio 3 – Por definir](Ejercicio-3)
-- [Ejercicio 4 – Por definir](Ejercicio-4)
 
 ## 🧰 Recursos adicionales
 - [Buenas prácticas](Buenas-prácticas)
