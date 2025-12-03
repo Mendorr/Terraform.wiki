@@ -163,6 +163,8 @@ A continuación se detallan los pasos para instalar Terraform en sistemas Window
         
          Si no salen errores, **se ha completado** el proceso de instalación de Terraform en tu equipo
 
+> **Nota**: Si usas PowerShell, los comandos son los mismos. Asegúrate de ejecutarla como administrador si encuentras problemas de permisos.
+
 ### Instalación en Linux
 
 A continuación se presentan los pasos para la instalación de Terraform en Linux.
@@ -219,6 +221,10 @@ A continuación se presentan los pasos para la instalación de Terraform en Linu
 #### **Via fichero binario**
 
 Útil para sistemas operativos **FreeBSD**, **OpenBSD** y **Solaris**
+
+1. Descarga el binario desde [terraform.io/downloads](https://www.terraform.io/downloads)
+2. Descomprime: `unzip terraform_*.zip`
+3. Mueve a PATH: `sudo mv terraform /usr/local/bin/`
 
 ## Extensiones para IDEs
 
@@ -288,7 +294,7 @@ Dada la complejidad y la naturaleza no oficial de las opciones actuales para Ecl
 | Comando              | Descripción                                                                                                           |
 | -------------------- | --------------------------------------------------------------------------------------------------------------------- |
 | `terraform init`     | Inicializa el directorio de trabajo y descarga proveedores                                                            |
-| `terraform plan`     | Revisa tus archivos de configuración para identificar cualquier discrepacia o error antes de aplicar cualquier cambio |
+| `terraform plan`     | Revisa tus archivos de configuración para identificar cualquier discrepancia o error antes de aplicar cualquier cambio |
 | `terraform apply`    | Ejecuta el plan e implementa la infraestructura                                                                       |
 | `terraform destroy`  | Elimina todos los recursos gestionados                                                                                |
 | `terraform fmt`      | Formatea el archivo `.tf` automáticamente                                                                             |
