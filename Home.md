@@ -54,13 +54,13 @@
 - 🏗️ Módulos y reutilización de código
 - 🔐 Manejo de secretos y variables
 - 🌐 Providers y conectores cloud
-- 📦 Despliegue 
+
 ```
 
 ### **Módulo 3: Prácticas Real-World**
 ```markdown
+- 📦 Despliegue 
 - 🚢 CI/CD con Terraform
 - ✅ Testing de infraestructura
 - 🏷️ Tagging y organización
-- 🛡️ Security best practices
 ```
