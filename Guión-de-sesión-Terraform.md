@@ -220,6 +220,67 @@ A continuación se presentan los pasos para la instalación de Terraform en Linu
 
 Útil para sistemas operativos **FreeBSD**, **OpenBSD** y **Solaris**
 
+## Extensiones para IDEs
+
+Para agilizar el desarrollo y mejorar la experiencia al trabajar con Terraform, es muy recomendable instalar la extensión correspondiente en tu entorno de desarrollo. Estas extensiones aportan:
+
+* **Resaltado de sintaxis** para el lenguaje HCL
+* **Autocompletado** de código (recursos, data sources, argumentos)
+* **Validación y formato** automático del código
+* **Navegación** entre módulos y recursos
+* **Atajos** para comandos comunes (`terraform init`, `plan`, `apply`)
+
+---
+
+### Visual Studio Code
+
+1. Abre la pestaña **Extensiones** desde el icono de la barra lateral izquierda o con el atajo:
+   - **Windows/Linux**: `Ctrl + Shift + X`
+   - **macOS**: `Cmd + Shift + X`
+
+2. En la barra de búsqueda, escribe **`Terraform`**
+
+3. Instala la extensión oficial **`HashiCorp Terraform`** (publicada por HashiCorp)
+
+4. **Reinicia VS Code** para que la extensión se active completamente
+
+> **Nota**: Esta extensión también es válida para archivos de formato `.tfvars` y `.hcl`
+
+---
+
+### Entornos JetBrains (IntelliJ IDEA, PyCharm, GoLand, etc.)
+
+1. Abre **Settings / Preferences**:
+   - Menú: `File → Settings` (Windows/Linux)
+   - Menú: `IntelliJ IDEA → Preferences` (macOS)
+   - Atajo: `Ctrl + Alt + S` (Windows/Linux) / `Cmd + ,` (macOS)
+
+2. Navega a la sección **Plugins**
+
+3. Selecciona la pestaña **Marketplace**
+
+4. Busca **`Terraform`** e instala el plugin oficial **`HashiCorp Terraform / HCL Language Support`**
+
+5. Haz clic en **OK** y **reinicia el IDE** cuando se te solicite
+
+---
+
+### Eclipse (Consideraciones Importantes)
+
+Actualmente, la instalación de soporte para Terraform en Eclipse no es directa:
+
+1. Desde la barra de menú, ve a `Help → Eclipse Marketplace`
+
+2. En el cuadro de búsqueda, intenta buscar **`Terraform`** o **`Terra Editor`**
+
+3. Es probable que encuentres plugins como **`Terra Editor`** o menciones de **`Terra Architect`**, pero **están obsoletos o desmantelados** y su instalación puede fallar
+
+#### Recomendación para la clase
+
+Dada la complejidad y la naturaleza no oficial de las opciones actuales para Eclipse, **no recomendamos su uso para este taller introductorio**. Sugerimos utilizar **VS Code** o algún IDE de **JetBrains** para una experiencia fluida y sin contratiempos.
+
+---
+
 ## 4. Tabla  y flujo de comandos básicos de Terraform
 
 ### 4.1. Tabla de comandos
