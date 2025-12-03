@@ -9,7 +9,7 @@
 - [Guión de sesión de Terraform](https://github.com/Mendorr/Terraform/wiki/Gui%C3%B3n-de-sesi%C3%B3n-Terraform)
 
 **Módulo 2 - Conceptos Avanzados de Terraform**
-- [Módulos y Reutilización de Código]()
+- [Módulos y Reutilización de Código](https://github.com/Mendorr/Terraform/wiki/M%C3%B3dulos-y-Reutilizaci%C3%B3n-de-C%C3%B3digo)
 - [Manejo de Secretos y Variables]()
 - [Providers y Conectores Cloud]()
 
