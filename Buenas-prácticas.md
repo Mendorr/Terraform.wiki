@@ -38,7 +38,7 @@ resource "google_sql_database_instance" "main" {
   }
 
   lifecycle {
-    **prevent_destroy = true**
+    prevent_destroy = true
   }
 }
 ```
