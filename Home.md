@@ -19,7 +19,7 @@
 - [📚 Contenidos Principales](#-contenidos-principales)
 - [🔧 Instalación de Terraform](https://github.com/Mendorr/Terraform/wiki/Gui%C3%B3n-de-sesi%C3%B3n-Terraform)
 - [💻 Ejercicios Prácticos](#-ejercicios-prácticos)
-- [📖 Recursos Adicionales](#-recursos-adicionales)
+- [📖 Recursos Adicionales](https://github.com/Mendorr/Terraform/wiki/Buenas-pr%C3%A1cticas)
 - [🤝 Contribuciones](#-contribuciones)
 
 ---
