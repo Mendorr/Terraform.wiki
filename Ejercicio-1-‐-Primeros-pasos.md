@@ -3,7 +3,7 @@ En esta actividad aprenderás los fundamentos de Terraform. La información que 
 
 > https://developer.hashicorp.com/terraform/tutorials
 
-**AVISO!**<br>
+**⚠️ AVISO**<br>
 Para facilitar la práctica y debido a las limitaciones impuestas por otros servicios, vamos a utilizar **Docker** como proveedor. Si aún no lo has hecho puedes instalarlo como se explica en la web: 
 
 > https://docs.docker.com/engine/install/
@@ -23,7 +23,6 @@ Aunque no sea un entorno de despliegue al estilo de AWS o Azure, los conceptos s
 En esta primer tutorial crearás un archivo de orquestación de Docker (Parecido a lo que harías en un docker-compose.yml). <br>
 Sigue los pasos que se indican, lee las explicaciones y completa los objetivos.
 
-## 0. Preparación
 Puedes clonar el ejercicio desde el repositorio: 
 > https://github.com/Mendorr/Terraform
 
@@ -35,7 +34,7 @@ ejercicio-1_primeros-pasos/
 └── solutions                # Solución final. Puedes consultar esta carpeta si te atascas
 ```
 
-## 1. Estructura del proyecto
+## 0. Estructura del proyecto
 HashiCorp recomienda una estructura convencional para los proyectos de Terraform. Aunque ofrece mucha flexibilidad para proyectos empresariales.<br>
 Su objetivo es simplificar el versionado y la gestión distribuida de infraestructura, en grandes equipos es importante tener un lenguaje común.
 
@@ -53,5 +52,41 @@ Su objetivo es simplificar el versionado y la gestión distribuida de infraestru
 └─ ...                  # Se introducirán módulos en otro momento, cada uno en su propia carpeta dentro de modules/
 ```
 
-## 2. Proveedores
+❗ **.tf** es la extensión que utilizan los archivos escritos con HCL.
 
+## 1. Proveedores 
+Un ***provider*** es un servicio de infraestructura, como AWS, Azure, OCI, entre otros.
+Cada proveedor tiene su propia CLI y forma de trabajar, pero Terraform unifica todo bajo un mismo lenguaje, ofreciendo una capa consistente para gestionarlos. Los proveedores pueden ser oficiales o creados por la comunidad, y **actualmente existen más de 1000 disponibles**.
+
+Puedes consultar los proveedores disponibles desde: 
+> https://registry.terraform.io/browse/providers
+
+❗ Terraform unifica lenguaje pero no configuraciones. Los proveedores pueden tener atributos y sistemas diferentes, por ejemplo al configurar las credenciales. Es importante que tengas esto en cuenta y consultes la documentación sobre cada proveedor. En nuestro caso usaremos Docker, puedes conocer más desde:
+> https://registry.terraform.io/providers/kreuzwerker/docker/latest
+
+El archivo que contendrá las configuraciones para los proveedores se llama **providers.tf**, en un mismo proyecto puedes tener tantos como lo necesite tu arquitectura. <br>
+
+```hcl
+terraform {
+  # Declaración de proveedores requeridos
+  required_providers {
+    docker ={
+      source  =        "kreuzwerker/docker"       # Ubicación del provider en el Terraform Registry
+      version=  "~> 3.0"  # Se usará cualquier versión compatible con la 3.x
+    }
+  }
+}
+
+# Configuración del provider Docker
+provider  "docker"             {
+                         # Este bloque se puede usar para parámetros adicionales si fuera necesario
+  # En local, la configuración por defecto conecta con el Docker Engine local
+}
+
+```
+
+💡 El código está mal formateado. HashiCorp recomienda un estilo uniforme. Puedes formatearlo con el CLI de Terraform, para ello situate en la carpeta raíz (Donde están todos los archivos) y ejecuta: 
+
+```bash
+terraform fmt
+```
