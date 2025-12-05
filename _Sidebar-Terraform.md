@@ -17,7 +17,7 @@
 - [Despliegue](https://github.com/Mendorr/Terraform/wiki/Despliegue)
 
 ## 🧪 Ejercicios prácticos
-- [Ejercicio 1 – Por definir](Ejercicio-1)
+- [Ejercicio 1 – Por definir](https://github.com/Mendorr/Terraform/wiki/Ejercicio-1-%E2%80%90-Primeros-pasos)
 - [Ejercicio 2 – Contenedor-Credenciales](https://github.com/Mendorr/Terraform/wiki/Ejercicio-2-Contenedor%E2%80%90Credenciales)
 - [Ejercicio 3 – Datos-Efímeros](https://github.com/Mendorr/Terraform/wiki/Ejercicio-3-Datos%E2%80%90Ef%C3%ADmeros)
 
