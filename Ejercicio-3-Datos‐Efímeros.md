@@ -12,4 +12,3 @@ Para ello se emplean variables sensibles, recursos aleatorios, un `null-resource
 * No almacenar datos sensibles en archivos, variables persistentes ni outputs visibles.
 * Usar `sensitive = true` en variables que contengan contraseñas o claves.
 * Registrar únicamente datos sensibles en logs o auditorías.
-* Recordar que Terraform no está diseñado para procesos efímeros, por lo que se deben usar mecanismos de forma cuidadosa para evitar fugas de información.
