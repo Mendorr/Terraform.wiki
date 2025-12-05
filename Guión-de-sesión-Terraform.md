@@ -143,7 +143,7 @@ A continuación se detallan los pasos para instalar Terraform en sistemas Window
    
    1. Mueve `terraform.exe` a una carpeta fija de tu sistema, por ejemplo:
       
-           `C:\Terraform\`
+           C:\Terraform\
    
    2. Añade dicha ruta al **PATH** del sistema:
       
