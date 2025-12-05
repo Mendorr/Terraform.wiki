@@ -1,4 +1,4 @@
-# Ejercicio 1 - Fundamentos 
+# Ejercicio 1 - Primeros pasos
 En esta actividad aprenderás las bases de Terraform. La información que encontrarás se ha extraído de los tutoriales oficiales, te recomendamos que les eches un vistazo (Los vídeos duran menos de 20 min. en total) 
 
 > https://developer.hashicorp.com/terraform/tutorials
