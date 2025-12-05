@@ -68,7 +68,7 @@ Puedes consultar los proveedores disponibles desde:
 
 El archivo que contendrá las configuraciones para los proveedores se llama **providers.tf**, en un mismo proyecto puedes tener tantos como lo necesite tu arquitectura. <br>
 Copia el siguiente contenido en tu archivo /root/providers.tf
-> **providers.tf**
+> **main.tf**
 ```hcl
 terraform              {
                             # Declaración de proveedores requeridos
@@ -89,11 +89,57 @@ provider "docker"            {
 
 💡 El código está mal formateado. HashiCorp recomienda un estilo uniforme. Puedes formatearlo con el CLI de Terraform, para ello situate en la carpeta raíz (Donde están todos los archivos) y ejecuta: 
 
-```bash
+```
 terraform fmt
 ```
 
-💡 Listo, ya tienes configurado el proveedor de Docker, ahora para descargar la implementación puedes ejecutar desde /root: 
-```bash
+💡 Listo, ya tienes configurado el proveedor de Docker, ahora para comprobar que la configuración es correcta puedes ejecutar: 
+```
+terraform validate
+```
+## 2. Recursos 
+Un **recurso** (`resource`) en Terraform representa cualquier entidad que pueda ser creada y gestionada por un proveedor de infraestructura. Esto incluye, por ejemplo, instancias de máquinas virtuales, bases de datos, buckets de almacenamiento, imágenes de contenedor, redes y muchos otros servicios.
+
+En el contexto de Docker, los recursos comunes son:
+
+* **Imágenes**: contenedores que se pueden ejecutar.
+* **Redes**: espacios de comunicación entre contenedores.
+* **Volúmenes**: almacenamiento persistente para contenedores.
+
+Cada recurso se identifica mediante un **nombre lógico** (`name`) y, cuando aplica, un **tag** o versión. Además, Terraform permite acceder a sus **atributos**, que proporcionan información detallada sobre el estado y la configuración de ese recurso.
+
+
+> **main.tf**
+```hcl 
+resource "docker_container" "nginx" {
+  name  = "tutorial-nginx"
+  image = "nginx:latest"
+  ports {
+    internal = 80
+    external = 8080
+  }
+}
+```
+
+💡 Ahora que has creado tu primer recurso ya estás listo para ejecutar terraform. Para descargar los proveedores y recursos puedes hacerlo con: 
+```
+terraform validate
 terraform init
 ```
+Seguidamente puedes visualizar el plan y aplicar cambios (Si todo está bien escribe **yes** en la terminal):
+```
+terraform plan
+terraform apply
+```
+
+💡 Recuerda que para visualizar tus contenedores en Docker puedes ejecutar: 
+```
+docker ps
+```
+
+## 3. Variables 
+Las variables, al igual que en cualquier otro lenguaje, sirven para almacenar información que podemos reutilizar.<br>
+Pueden ser de 2 tipos: **input** o **output**.
+
+## 4. Módulos 
+## 5. Siguientes pasos 
