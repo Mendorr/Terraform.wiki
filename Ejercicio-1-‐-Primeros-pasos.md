@@ -3,9 +3,12 @@ En esta actividad aprenderás las bases de Terraform. La información que encont
 
 > https://developer.hashicorp.com/terraform/tutorials
 
-Para facilitar la práctica vamos a utilizar Docker como proveedor, deberás tenerlo instalado previamente en tu máquina. Si aún no lo has hecho puedes instalarlo como indican en su página: 
+**AVISO!**
+Para facilitar la práctica y debido a las limitaciones impuestas por otros servicios, vamos a utilizar **Docker** como proveedor. Si aún no lo has hecho puedes instalarlo como se explica en la web: 
 
 > https://docs.docker.com/engine/install/
+
+Aunque no sea un entorno de despliegue al estilo de AWS o Azure, los conceptos básicos son idénticos. 
 
 ## ¿Qué aprenderás? 
 1. Conceptos básicos del lenguaje de Terraform. 
@@ -14,5 +17,18 @@ Para facilitar la práctica vamos a utilizar Docker como proveedor, deberás ten
 4. Usar los comandos más comunes del **CLI** de Terraform.
 5. Consultar **documentación** oficial para resolver tus dudas. 
 
+***
 
+# Enunciado
+En esta primer tutorial crearás un archivo de orquestación de Docker (Parecido a lo que harías en un docker-compose.yml).
+
+Sigue los pasos que se indican y lee las explicaciones. El contenido 
+
+## 1. Directorios
+HashiCorp recomienda una estructura convencional para los proyectos de Terraform. Aunque ofrece mucha flexibilidad para proyectos empresariales.
+Su objetivo es simplificar el versionado y la gestión distribuida de infraestructura, en grandes equipos es importante tener un lenguaje común.
+
+> https://developer.hashicorp.com/terraform/language/style#style-guide
+
+## 2. Proveedores
 
