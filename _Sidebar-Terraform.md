@@ -22,5 +22,4 @@
 - [Ejercicio 3 – Datos efímeros](https://github.com/Mendorr/Terraform/wiki/Ejercicio-3-Datos%E2%80%90Ef%C3%ADmeros)
 
 ## 🧰 Recursos adicionales
-- [Buenas prácticas](Buenas-prácticas)
-- [Solución de errores comunes](Troubleshooting)
+- [Buenas prácticas](https://github.com/Mendorr/Terraform/wiki/Buenas-pr%C3%A1cticas)
