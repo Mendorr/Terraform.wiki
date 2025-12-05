@@ -18,7 +18,7 @@
 - [🎯 Objetivo del Curso](#-objetivo-del-curso)
 - [📚 Contenidos Principales](#-contenidos-principales)
 - [🔧 Instalación de Terraform](https://github.com/Mendorr/Terraform/wiki/Gui%C3%B3n-de-sesi%C3%B3n-Terraform)
-- [💻 Ejercicios Prácticos](#-ejercicios-prácticos)
+- [💻 Ejercicios Prácticos](https://github.com/Mendorr/Terraform/wiki/Ejercicios)
 - [📖 Recursos Adicionales](https://github.com/Mendorr/Terraform/wiki/Buenas-pr%C3%A1cticas)
 - [🤝 Contribuciones](#-contribuciones)
 
