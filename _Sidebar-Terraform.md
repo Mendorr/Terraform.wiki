@@ -18,7 +18,7 @@
 
 ## 🧪 Ejercicios prácticos
 - [Ejercicio 1 – Por definir](Ejercicio-1)
-- [Ejercicio 2 – Contenedor-Credenciales](Ejercicio-2)
+- [Ejercicio 2 – Contenedor-Credenciales](https://github.com/Mendorr/Terraform/wiki/Ejercicio-2-Contenedor%E2%80%90Credenciales)
 - [Ejercicio 3 – Por definir](Ejercicio-3)
 
 ## 🧰 Recursos adicionales
