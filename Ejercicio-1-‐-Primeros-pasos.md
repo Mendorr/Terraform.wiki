@@ -98,6 +98,8 @@ terraform fmt
 terraform validate
 ```
 ## 2. Recursos 
+> https://developer.hashicorp.com/terraform/language/resources
+
 Un **recurso** (`resource`) en Terraform representa cualquier entidad que pueda ser creada y gestionada por un proveedor de infraestructura. Esto incluye, por ejemplo, instancias de máquinas virtuales, bases de datos, buckets de almacenamiento, imágenes de contenedor, redes y muchos otros servicios.
 
 En el contexto de Docker, los recursos comunes son:
