@@ -40,8 +40,10 @@ Su objetivo es simplificar el versionado y la gestión distribuida de infraestru
 
 > https://developer.hashicorp.com/terraform/language/style#style-guide
 
+Al final de la explicación deberás tener una estructura como la siguiente:
+
 ```hcl
-/root
+/solutions
 │
 ├─ main.tf              # Contiene la definición principal de recursos y módulos que forman la infraestructura.
 ├─ variables.tf         # Declara las variables de entrada para parametrizar la configuración (tipos, valores por defecto, validaciones).
@@ -65,28 +67,33 @@ Puedes consultar los proveedores disponibles desde:
 > https://registry.terraform.io/providers/kreuzwerker/docker/latest
 
 El archivo que contendrá las configuraciones para los proveedores se llama **providers.tf**, en un mismo proyecto puedes tener tantos como lo necesite tu arquitectura. <br>
-
+Copia el siguiente contenido en tu archivo /root/providers.tf
+> **providers.tf**
 ```hcl
-terraform {
-  # Declaración de proveedores requeridos
-  required_providers {
-    docker ={
-      source  =        "kreuzwerker/docker"       # Ubicación del provider en el Terraform Registry
-      version=  "~> 3.0"  # Se usará cualquier versión compatible con la 3.x
+terraform              {
+                            # Declaración de proveedores requeridos
+  required_providers{
+    docker= {
+      source=            "kreuzwerker/docker"              # Ubicación del provider en el Terraform Registry
+  version= "~> 3.0"                            # Se usará cualquier versión compatible con la 3.x
     }
   }
 }
 
 # Configuración del provider Docker
-provider  "docker"             {
-                         # Este bloque se puede usar para parámetros adicionales si fuera necesario
-  # En local, la configuración por defecto conecta con el Docker Engine local
+provider "docker"            {
+                 # Este bloque se puede usar para parámetros adicionales si fuera necesario
+       # En local, la configuración por defecto conecta con el Docker Engine local
 }
-
 ```
 
 💡 El código está mal formateado. HashiCorp recomienda un estilo uniforme. Puedes formatearlo con el CLI de Terraform, para ello situate en la carpeta raíz (Donde están todos los archivos) y ejecuta: 
 
 ```bash
 terraform fmt
+```
+
+💡 Listo, ya tienes configurado el proveedor de Docker, ahora para descargar la implementación puedes ejecutar desde /root: 
+```bash
+terraform init
 ```
