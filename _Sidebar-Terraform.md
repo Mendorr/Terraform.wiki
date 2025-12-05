@@ -23,3 +23,4 @@
 
 ## 🧰 Recursos adicionales
 - [Buenas prácticas](https://github.com/Mendorr/Terraform/wiki/Buenas-pr%C3%A1cticas)
+- [Glosario](https://github.com/Mendorr/Terraform/wiki/Glosario-de-t%C3%A9rminos)
