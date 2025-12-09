@@ -141,7 +141,121 @@ docker ps
 
 ## 3. Variables 
 Las variables, al igual que en cualquier otro lenguaje, sirven para almacenar información que podemos reutilizar.<br>
-Pueden ser de 2 tipos: **input** o **output**.
+Pueden ser de 2 tipos: **input** o **output** y se almacenan en archivos dedicados (Normalmente variables.tf).<br>
+Para definir variables crea un archivo en la raíz llamado variables.tf con el siguiente contenido:
+
+> **variables.tf**
+```hcl
+variable "nginx_image" {
+  type    = string
+  default = "nginx:latest"
+}
+
+variable "nginx_port" {
+  type    = number
+  default = 8080
+}
+```
+
+Dentro de los recursos se pueden usar con var.nombre.
+
+```hcl
+resource "docker_container" "nginx" {
+  name  = "tutorial-nginx"
+  image = var.nginx_image
+
+  ports {
+    internal = 80
+    external = var.nginx_port
+  }
+}
+```
+
+💡 Vuelve a ejecutar validate y comprueba que todo se resuelve correctamente.
+```
+terraform validate
+```
 
 ## 4. Módulos 
-## 5. Siguientes pasos 
+Normalmente tendremos configuraciones muy similares.<br>
+En Docker por ejemplo es común utilizar el mismo setup para una base de datos como redis.<br>
+Para reutilizar las configuraciones de terraform se hace uso de módulos. Un módulo encapsula una configuración y permite su reutilización.<br>
+Para permitir la configuración del módulo se pueden crear parámetros de entrada a modo de variables.<br>
+
+Para crear un módulo crea la carpeta ./modules/redis <br>
+Dentro de la misma crea los archivos main.tf, output.tf y variables.tf. 
+
+> **./main.tf (El de la raíz)**
+```hcl
+resource "docker_network" "tutorial_net" {
+  name = "tutorial-network"
+}
+
+resource "docker_container" "nginx" {
+  name  = "tutorial-nginx"
+  image = var.nginx_image
+  networks_advanced {
+    name = docker_network.tutorial_net.name
+  }
+  ports {
+    internal = 80
+    external = var.nginx_port
+  }
+}
+module "redis" {
+  source        = "./modules/redis"
+  name          = "tutorial-redis"
+  image         = "redis:7.0"
+  internal_port = 6379
+  external_port = 6379
+  network_name = docker_network.tutorial_net.name
+}
+```
+
+> **./modules/redis/main.tf**
+```hcl
+terraform {
+  required_providers {
+    docker = {
+      source  = "kreuzwerker/docker"
+      version = "3.6.2"
+    }
+  }
+}
+resource "docker_container" "redis" {
+  name  = var.name
+  image = var.image
+  networks_advanced {
+    name = var.network_name
+  }
+  ports {
+    internal = var.internal_port
+    external = var.external_port
+  }
+}
+```
+
+> **./modules/redis/variables.tf**
+```hcl
+variable "name" {}
+variable "image" {}
+variable "internal_port" { type = number }
+variable "external_port" { type = number }
+variable "network_name" {}
+```
+
+> **./modules/redis/outputs.tf**
+```hcl
+output "container_name" {
+    value = docker_container.redis.name
+}
+```
+
+💡 Tu configuración ha quedado lista, puedes ejecutar todas los comandos para probar la infraestructura: 
+```
+terraform validate
+terraform init
+terraform plan
+terraform apply
+docker ps
+```
