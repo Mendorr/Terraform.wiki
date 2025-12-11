@@ -26,10 +26,10 @@ La importancia de Terraform radica en su capacidad para simplificar y automatiza
 
 * Lenguaje HCL (HashiCorp Configuration Language): Manejo adecuado del lenguaje que Terraform utiliza. Crucial para entender cómo definir infraestructuras de manera declarativa.
 
-## 2. Requisitos previos
+## 2. Requisitos previos  
 
 Antes de comenzar con la instalación de Terraform, es necesario asegurarse de que el entorno de trabajo cumple con los siguientes requisitos. Esto garantizará que la herramienta funcione correctamente y que se pueda completar la parte práctica del proyecto sin incidencias.
-- [x] **Sistema operativo compatible**
+- [x] **Sistema operativo compatible**  
   Terraform es compatible con los principales **sistemas operativos**:
   
   * Windows (10/11)
@@ -39,7 +39,9 @@ Antes de comenzar con la instalación de Terraform, es necesario asegurarse de q
   * Linux nativo y distribucione basadas en Debian, RedHat, Arch, etc.
   
   Asegúrate de conocer tu arquitectura (x86_64 o ARM), ya que la descarga puede variar.
-- [x] **Git instalado**
+  > 💡*Si no sabes tu arquitectura*:
+  > Ve a **Configuración** > **Sistema** > **Acerca de** y comprueba el tipo de sistema.
+- [x] **Git instalado**  
   Git será necesario para:
   
   * Descargar el repositorio del proyecto
@@ -52,8 +54,59 @@ Antes de comenzar con la instalación de Terraform, es necesario asegurarse de q
     ```bash
     git --version
     ```
+  Si no lo tienes instalado, sigue los siguientes pasos:
+    #### Windows  
+    * Ve a la página oficial de Git: [Git Installer](https://git-scm.com/download/win)
+    * Descarga el instalador correspondiente
+    * Ejecuta el instalador y sigue los pasos:
+        * Acepta la licencia
+        * Selecciona las opciones por defecto
+        * Asegúrate de que "**Git from the command line**" está seleccionado para poder usar Git desde CMD o Pweshell
+        * Finaliza la instalación
+    * Abre CMD o PowerShell y escribe:
+      ```bash
+      git --version
+      ```
+    Si te muestra la versión, Git se instaló correctamente.
+    
+    #### macOS
+    * Abre la **Terminal**.
+    * Escribe:
+      ```bash
+      git --version
+      ```
+      * Si Git no está instalado, macOS te sugiere instalar **Xcode Command Line Tools**
+    * Acepta la instalación y espera a que se complete.
+    * Comprueba la instalación con:
+      ```bash
+      git --version
+      ``` 
+    _Alternativa_: Puedes instalar Git con **Homebrew** si lo tienes:
+    ```bash
+    brew install git
+    ```
 
-- [x] **Permisos de administrador**
+    #### Linux(Ubuntu/Debian)
+    * Abre la **Terminal**
+    * Actualiza los repositorios:
+      ```bash
+      sudo apt update
+      ```
+    * Instala Git:
+      ```bash
+      sudo apt install git
+      ```
+    * Comprueba la instalación:
+      ```bash
+      git --version
+      ```
+    _Para otras distribuciones_:
+    * Fedora: `sudo dnf install git`
+    * Arch Linux: sudo pacman -S git
+  
+
+
+- [x] **Permisos de administrador**  
   En algunos sistemas, la instalación y configuración de Terraform requieren permisos de superusuario (administrador), especialmente cuando:
   
   * Se modifican variables de entorno.
@@ -62,7 +115,7 @@ Antes de comenzar con la instalación de Terraform, es necesario asegurarse de q
   
   * Se gestionan componentes del sistema.
 
-- [x] **Docker Desktop**
+- [x] **Docker Desktop**  
   Terraform se integrará en el proyecto con el **proveedor Docker**, por lo que es importante tener **Docker Desktop** instalado y funcionando.
   Verifique que Docker funciona:
 
