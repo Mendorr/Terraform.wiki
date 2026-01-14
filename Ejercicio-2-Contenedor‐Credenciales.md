@@ -5,7 +5,7 @@ Tu empresa está preparando el despliegue en contenedores Docker de una imagen o
 
 El DevOps responsable de esta parte del proyecto se ha puesto enfermo y te han asignado temporalmente su trabajo. En la rama seguridad del repositorio encuentras una carpeta llamada contenedor-credenciales, donde se conserva el progreso del despliegue realizado con Terraform.
 
-Sin embargo, descubres que el anterior responsable ha cometido varias malas prácticas relacionadas con la seguridad y ha dejado configuraciones inapropiadas en los ficheros.
+Sin embargo, descubres que el anterior responsable ha cometido malas prácticas relacionadas con la seguridad y ha dejado configuraciones inapropiadas en los ficheros.
 
 Tu objetivo es identificar, corregir y justificar las mejoras necesarias para asegurar este despliegue.
 
